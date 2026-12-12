@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Admission Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+        header, footer {
+            background-color: lightblue;
+            padding: 15px;
+            text-align: center;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main">Skip to Main Content</a>
+
+    <header>
+        <h1>Student Admission Form</h1>
+        <p>Welcome to our college</p>
+    </header>
+
+    <main id="main">
+        <section>
+            <h2>Course Details</h2>
+
+            <table>
+                <caption>Available Courses</caption>
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                </tr>
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>4 Years</td>
+                </tr>
+                <tr>
+                    <td>B.Tech AI and ML</td>
+                    <td>4 Years</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Admission Form</h2>
+
+            <form action="submit.php" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name"
+                           name="name" required>
+                    <br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email"
+                           name="email" required>
+                    <br>
+
+                    <label for="mobile">Mobile:</label><br>
+                    <input type="text" id="mobile"
+                           name="mobile"
+                           pattern="[0-9]{10}" required>
+                    <br>
+
+                    <label for="course">Select Course:</label><br>
+                    <select id="course" name="course">
+                        <option value="cse">CSE</option>
+                        <option value="aiml">AI and ML</option>
+                    </select>
+                    <br>
+
+                    <label for="address">Address:</label><br>
+                    <textarea id="address" name="address"
+                              rows="4" cols="30"></textarea>
+                    <br><br>
+
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Name: Shruti</p>
+        <p>Admission No.: 2026B15310077</p>
+    </footer>
+</body>
+</html>

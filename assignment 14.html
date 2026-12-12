@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested and Responsive Table</title>
+    <style>
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Details</h1>
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Course Details</th>
+                <th>City</th>
+            </tr>
+
+            <tr>
+                <td>Shruti</td>
+                <td>
+                    <table>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+                        <tr>
+                            <td>Maths</td>
+                            <td>85</td>
+                        </tr>
+                        <tr>
+                            <td>Physics</td>
+                            <td>90</td>
+                        </tr>
+                    </table>
+                </td>
+                <td>Unnao</td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        <p>Name: Shruti</p>
+        <p>Admission No.: 2026B15310077</p>
+    </footer>
+</body>
+</html>
